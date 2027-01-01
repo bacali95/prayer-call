@@ -43,7 +43,7 @@ jobs:
 
       - uses: ./.github/actions/setup-frontend
 
-      - name: Lint (oxlint)
+      - name: Lint
         run: bun lint
 
       - name: Typecheck

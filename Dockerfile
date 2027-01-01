@@ -1,5 +1,5 @@
 # Frontend build
-FROM oven/bun:1.4.4-alpine AS frontend-builder
+FROM oven/bun:1.5.0-alpine AS frontend-builder
 WORKDIR /app/frontend
 COPY frontend/ ./
 RUN bun install --frozen-lockfile && bun run build

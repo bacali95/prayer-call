@@ -35,7 +35,7 @@ which writes them to `frontend/e2e/screenshots/`.
 
 ## Quick start (local development)
 
-Prerequisites: Python 3.12+, [bun](https://bun.sh) 1.4.4 (pinned in `frontend/package.json`).
+Prerequisites: Python 3.12+, [bun](https://bun.sh) 1.5.0 (pinned in `frontend/package.json`).
 
 Backend, in a virtual environment on port 3001:
 
@@ -121,7 +121,7 @@ pytest
 Frontend (in `frontend/`):
 
 ```bash
-bun run lint
+bun lint            # built into Bun, rules in .oxlintrc.json; add --fix to apply fixes
 bun check
 bun run test        # Vitest + Testing Library
 bun run test:e2e    # Playwright; builds and serves on :4173
